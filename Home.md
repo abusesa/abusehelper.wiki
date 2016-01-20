@@ -18,4 +18,4 @@ AbuseHelper is toolkit for CERTs and abuse teams. It is a modular, (hopefully) s
 
 ### Data Harmonization Ontology
 
-A number of CSIRT teams and Codenomicon have put together a unified [[Data Harmonization Ontology]] to enhance the actionable reporting and analysis of the collected abuse information. Each revision of the document will contain a date YYYY-MM-DD, which denotes the version of the document.
+This document has now been moved under the AbuseHelper repository [docs/Harmonization.md](https://github.com/abusesa/abusehelper/blob/master/docs/Harmonization.md)
